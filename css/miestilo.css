@@ -1,0 +1,126 @@
+/* Íconos blancos */
+.iconoblanco {
+    color: white;
+    font-size: 15px;
+}
+
+#topbar {
+    background-color: #09947d;
+}
+
+#topbar span {
+    color: white;
+    font-weight: bold;
+}
+
+.paddingtopbar{
+    padding-left: 30px;
+}
+
+.paddingtopbararribaabajo{
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.letranegra{
+    font-weight: bold;
+    color: black;
+}
+
+.grisclaro{
+    color: rgb(216, 216, 216);
+}
+
+.fondoverde{
+    background-color: #09947d;
+}
+
+.letrablanca{
+    color: white;
+}
+
+.bordegrisclaro{
+    border: 2px solid rgb(243, 243, 243);
+}
+
+.bordeverde{
+    border: 2px solid #09947d;
+}
+
+.fondogrisclaro{
+    background-color: rgb(243, 243, 243);
+}
+
+.paddingsection{
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.letranegra{
+    color: black;
+    font-weight: bold;
+}
+
+.colorverde{
+    color: #09947d;
+}
+
+.paddingbotonhero{
+    padding-right: 10px;
+    padding-left: 10px;
+}
+
+.imagenredonda{
+    border-radius: 20px;
+}
+
+.botongrande{
+    font-size: 50px;
+}
+
+.iconoredondo{
+    border-radius: 100%;
+    background-color: #d4f0ec;
+    padding: 20px;
+    
+}
+
+.tituloabout{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.fondoverdeclaro{
+    background-color: #eef5f4;
+}
+
+.margennewsletter{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.letralight{
+    font-weight: lighter;
+}
+
+.letragris{
+    color: rgb(105, 105, 105);
+}
+
+.paddingbotton{
+    padding-bottom: 50px;
+}
+
+.iconogris{
+    color: gray;
+    margin-left: 3%;
+    font-size: 20px;
+}
+
+.fondoverdeblanco{
+    color: #eef1f1;
+}
+
+.paddingfooter{
+    padding-bottom: 50px;
+}
